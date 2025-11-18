@@ -1,0 +1,8 @@
+{
+	// Update this path to point to your Godot executable
+	// Common locations:
+	// - Downloads: "C:\\Users\\YourUsername\\Downloads\\Godot_v4.2-stable_win64.exe"
+	// - Program Files: "C:\\Program Files\\Godot\\Godot_v4.2-stable_win64.exe"
+	// - Desktop: "C:\\Users\\YourUsername\\Desktop\\Godot_v4.2-stable_win64.exe"
+	"godot.path": "C:\\Path\\To\\Godot.exe"
+}

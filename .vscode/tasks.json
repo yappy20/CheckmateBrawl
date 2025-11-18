@@ -1,0 +1,77 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run Godot Project",
+			"type": "shell",
+			"command": "D:\\Godot_v4.2.2-stable_win64.exe\\Godot_v4.2.2-stable_win64.exe",
+			"args": [
+				"--path",
+				"${workspaceFolder}"
+			],
+			"problemMatcher": [],
+			"presentation": {
+				"reveal": "always",
+				"panel": "new"
+			},
+			"group": {
+				"kind": "build",
+				"isDefault": true
+			},
+			"windows": {
+				"options": {
+					"shell": {
+						"executable": "powershell.exe",
+						"args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-Command"]
+					}
+				}
+			}
+		},
+		{
+			"label": "Run Godot Project (Editor)",
+			"type": "shell",
+			"command": "D:\\Godot_v4.2.2-stable_win64.exe\\Godot_v4.2.2-stable_win64.exe",
+			"args": [
+				"--path",
+				"${workspaceFolder}",
+				"--editor"
+			],
+			"problemMatcher": [],
+			"presentation": {
+				"reveal": "always",
+				"panel": "new"
+			},
+			"windows": {
+				"options": {
+					"shell": {
+						"executable": "powershell.exe",
+						"args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-Command"]
+					}
+				}
+			}
+		},
+		{
+			"label": "Run Godot Project (Headless)",
+			"type": "shell",
+			"command": "D:\\Godot_v4.2.2-stable_win64.exe\\Godot_v4.2.2-stable_win64.exe",
+			"args": [
+				"--path",
+				"${workspaceFolder}",
+				"--headless"
+			],
+			"problemMatcher": [],
+			"presentation": {
+				"reveal": "always",
+				"panel": "new"
+			},
+			"windows": {
+				"options": {
+					"shell": {
+						"executable": "powershell.exe",
+						"args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-Command"]
+					}
+				}
+			}
+		}
+	]
+}
